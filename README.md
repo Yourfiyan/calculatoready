@@ -1,44 +1,28 @@
-# 🧰 CalculatoReady – Simple Web Calculator
+# CalculatoReady - A Web Calculator
 
-A basic calculator built using vanilla HTML, CSS, and JavaScript. Designed for simplicity, with a focus on clarity in layout and core functionality. This project showcases practical JavaScript techniques and clean structural organization.
+CalculatoReady is a sleek, responsive, and user-friendly web-based calculator built with modern web technologies. It provides a simple and intuitive interface for performing basic arithmetic operations.
 
----
+## Features
 
-## 🔍 Features and Techniques
+*   **Basic Arithmetic:** Perform addition, subtraction, multiplication, and division.
+*   **Clear and Backspace:** Easily clear the entire input or delete the last character.
+*   **Decimal Support:** Use decimal points for floating-point calculations.
+*   **Responsive Design:** The calculator is designed to work seamlessly on both desktop and mobile devices.
+*   **Error Handling:** The calculator handles errors like division by zero.
+*   **Modern UI:** A clean, dark-themed interface for a pleasant user experience.
 
-This project uses only native browser technologies and highlights a few areas of interest:
+## Technologies Used
 
-- [DOM event handling](https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener) for interactive button clicks.
-- [Element selection and traversal](https://developer.mozilla.org/docs/Web/API/Document/querySelectorAll) using `querySelectorAll`.
-- Input validation to prevent duplicate operators or malformed expressions (e.g., division by zero).
-- Basic [CSS Grid](https://developer.mozilla.org/docs/Web/CSS/CSS_grid_layout) for responsive layout of calculator buttons.
-- [CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) for theme management.
-- [CSS Transitions and Transforms](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions) for UI feedback.
-- [Responsive Design with Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_queries) ensures adaptability across devices.
-- Robust numeric parsing using `parseFloat()` and `isNaN()`.
+*   **HTML5:** For the structure of the calculator.
+*   **CSS3:** For styling and creating a responsive layout.
+*   **JavaScript (ES6):** For the calculator's logic and functionality.
 
----
+## How to Use
 
-## 📚 Libraries & External Resources
+1.  Clone this repository to your local machine.
+2.  Open the `index.html` file in your web browser.
+3.  Start calculating!
 
-- Font: [Segoe UI – Google Fonts](https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap)
-- Icons: [Font Awesome](https://fontawesome.com/) ([CDN Link](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css))
+## License
 
-No external JavaScript or CSS frameworks are used. All functionality is written using core browser APIs.
-
----
-
-## 📁 Project Structure
-
-```plaintext
-.
-├── index.html
-├── style.css
-└── script.js
-```
-
-### Folder Notes
-
-- Root files include all layout, styling, and JavaScript logic.
-
----
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
