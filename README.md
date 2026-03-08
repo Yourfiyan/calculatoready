@@ -1,44 +1,75 @@
-# 🧰 CalculatoReady – Simple Web Calculator
+# � CalculatoReady
 
-A basic calculator built using vanilla HTML, CSS, and JavaScript. Designed for simplicity, with a focus on clarity in layout and core functionality. This project showcases practical JavaScript techniques and clean structural organization.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
----
+A beginner-friendly web calculator built with vanilla HTML, CSS, and JavaScript. Zero dependencies, zero frameworks — just clean browser APIs demonstrating core front-end fundamentals.
 
-## 🔍 Features and Techniques
+## Features
 
-This project uses only native browser technologies and highlights a few areas of interest:
+- **Arithmetic operations** — addition, subtraction, multiplication, division
+- **Input validation** — prevents duplicate operators, handles division by zero
+- **Responsive layout** — CSS Grid adapts to any screen size
+- **Themed UI** — CSS custom properties for easy color management
+- **Smooth interactions** — CSS transitions and transforms for button feedback
+- **Overflow protection** — long results are truncated with `toPrecision()`
 
-- [DOM event handling](https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener) for interactive button clicks.
-- [Element selection and traversal](https://developer.mozilla.org/docs/Web/API/Document/querySelectorAll) using `querySelectorAll`.
-- Input validation to prevent duplicate operators or malformed expressions (e.g., division by zero).
-- Basic [CSS Grid](https://developer.mozilla.org/docs/Web/CSS/CSS_grid_layout) for responsive layout of calculator buttons.
-- [CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) for theme management.
-- [CSS Transitions and Transforms](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions) for UI feedback.
-- [Responsive Design with Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_queries) ensures adaptability across devices.
-- Robust numeric parsing using `parseFloat()` and `isNaN()`.
+## Tech Stack
 
----
+| Layer | Technology |
+|-------|-----------|
+| Markup | HTML5 |
+| Styling | CSS3 (Grid, Custom Properties, Media Queries) |
+| Logic | Vanilla JavaScript (ES6+) |
+| Font | Segoe UI via Google Fonts |
+| Icons | Font Awesome 6.4 (CDN) |
 
-## 📚 Libraries & External Resources
+## Getting Started
 
-- Font: [Segoe UI – Google Fonts](https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap)
-- Icons: [Font Awesome](https://fontawesome.com/) ([CDN Link](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css))
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourfiyan/calculatoready.git
+   cd calculatoready
+   ```
+2. Open `index.html` in your browser — no build step required.
 
-No external JavaScript or CSS frameworks are used. All functionality is written using core browser APIs.
+## Project Structure
 
----
-
-## 📁 Project Structure
-
-```plaintext
-.
-├── index.html
-├── style.css
-└── script.js
+```
+calculatoready/
+├── index.html      # Page layout and calculator markup
+├── style.css       # Theming, grid layout, responsive design
+├── script.js       # Calculator logic and DOM event handling
+├── LICENSE         # MIT License
+└── README.md
 ```
 
-### Folder Notes
+## Architecture
 
-- Root files include all layout, styling, and JavaScript logic.
+```mermaid
+flowchart LR
+    A[User clicks button] --> B[DOM Event Listener]
+    B --> C{Button type?}
+    C -->|Number| D[Append to current input]
+    C -->|Operator| E[Store operand + operator]
+    C -->|Equals| F[Evaluate expression]
+    C -->|Clear| G[Reset state]
+    D --> H[Update display]
+    E --> H
+    F --> H
+    G --> H
+```
 
----
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for vulnerability reporting.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
